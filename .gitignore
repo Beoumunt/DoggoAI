@@ -7,7 +7,7 @@ wheels/
 *.egg-info
 
 #AI MODEL
-src/model/
+src/model/*
 
 # Virtual environments
 .venv
