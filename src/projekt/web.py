@@ -5,7 +5,7 @@ from PIL import Image, UnidentifiedImageError
 from projekt.model import load_model
 
 def web():
-    st.title("Rozpoznawanie rasy psa")
+    st.title("ROZPOZNAJ RASE PSA!")
     uploaded_image = st.file_uploader(
         "Wybierz zdjęcie",
         type=["jpg", "jpeg", "png", "webp"],
