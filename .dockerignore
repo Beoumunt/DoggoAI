@@ -1,0 +1,5 @@
+.git
+.venv
+sec/model/
+**/__pycache__
+
