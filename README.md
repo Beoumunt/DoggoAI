@@ -2,11 +2,13 @@
 
 [Aplikacja w Azure](https://doggo-ai-app.proudplant-89bfef0a.italynorth.azurecontainerapps.io/)
 
+Aplikacja jest w trybie "cold". Przy pierwszym włączeniu, strona może się dłużej ładować.
+
 Aplikacja rozpoznaje rasę psa na podstawie zdjęcia w formacie JPG, PNG lub WebP. Po wgraniu zdjęcia i kliknięciu „Rozpoznaj rasę” wyświetla najbardziej prawdopodobną rasę i wynik modelu w procentach.
 
 Interfejs powstał w Streamlit. Aplikacja korzysta z bibliotek PyTorch i Transformers oraz gotowego [modelu ViT z Hugging Face](https://huggingface.co/wesleyacheng/dog-breeds-multiclass-image-classification-with-vit). Model wskazuje jedną ze 120 ras, również w przypadku mieszańców.
 
-## Uruchomienie lokalne
+## Alternatywny dostęp do aplikacji - Uruchomienie lokalne
 
 Polecenia należy wykonać w głównym katalogu sklonowanego repozytorium DoggoAI. Do wyboru są dwa sposoby uruchomienia.
 
