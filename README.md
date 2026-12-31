@@ -2,7 +2,7 @@
 
 [Aplikacja w Azure](https://doggo-ai-app.proudplant-89bfef0a.italynorth.azurecontainerapps.io/)
 
-Aplikacja jest w trybie "cold". Przy pierwszym włączeniu, strona może się dłużej ładować.
+Aplikacja korzysta z mechanizmu skalowania do zera (scale to zero). Po dłuższym okresie bezczynności pierwsze uruchomienie może potrwać dłużej (cold start).
 
 Aplikacja rozpoznaje rasę psa na podstawie zdjęcia w formacie JPG, PNG lub WebP. Po wgraniu zdjęcia i kliknięciu „Rozpoznaj rasę” wyświetla najbardziej prawdopodobną rasę i wynik modelu w procentach.
 
