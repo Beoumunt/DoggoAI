@@ -35,5 +35,5 @@ def get_breed(image):
 	return breed, score
 
 def format_probabilities(probabilities):
-
+	# niedokoczona funkcja do formatowania prawdopodobieństw
 	return 0
