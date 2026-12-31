@@ -11,7 +11,7 @@ def web():
     st.logo(LOGO, size="large")
     st.title("ROZPOZNAJ RASE PSA!")
     uploaded_image = st.file_uploader(
-        "Wybierz zdjęcie",
+        "Wybierz lub wklej zdjęcie",
         type=["jpg", "jpeg", "png", "webp"],
     )
 
