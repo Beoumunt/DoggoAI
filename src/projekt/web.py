@@ -1,8 +1,7 @@
-import torch
 import streamlit as st
 
 from PIL import Image, UnidentifiedImageError
-from projekt.model import load_model
+from projekt.model import get_breed, format_probabilities
 
 def web():
     st.title("ROZPOZNAJ RASE PSA!")
@@ -23,15 +22,8 @@ def web():
     st.image(image, caption=uploaded_image.name)
 
     if st.button("Rozpoznaj rasę", type="primary"):
-        with st.spinner("Analizuję zdjęcie..."):
-            processor, model = load_model()
-            inputs = processor(images=image, return_tensors="pt")
 
-            with torch.inference_mode():
-                logits = model(**inputs).logits[0]
-                probabilities = torch.softmax(logits, dim=-1)
-                score, class_index = probabilities.max(dim=0)
+        breed, score = get_breed(image)
 
-        breed = model.config.id2label[class_index.item()].replace("_", " ")
         st.success(f"Najbardziej prawdopodobna rasa: {breed}")
         st.caption(f"Wynik modelu: {score.item():.1%}")
