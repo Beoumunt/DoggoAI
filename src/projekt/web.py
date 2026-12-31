@@ -1,9 +1,14 @@
-import streamlit as st
+from pathlib import Path
 
+import streamlit as st
 from PIL import Image, UnidentifiedImageError
-from projekt.model import get_breed, format_probabilities
+
+LOGO = Path(__file__).with_name("logo.png")
+
 
 def web():
+    st.set_page_config(page_title="DogooAI", page_icon=LOGO)
+    st.logo(LOGO, size="large")
     st.title("ROZPOZNAJ RASE PSA!")
     uploaded_image = st.file_uploader(
         "Wybierz zdjęcie",
@@ -22,6 +27,7 @@ def web():
     st.image(image, caption=uploaded_image.name)
 
     if st.button("Rozpoznaj rasę", type="primary"):
+        from projekt.model import get_breed
 
         breed, score = get_breed(image)
 
